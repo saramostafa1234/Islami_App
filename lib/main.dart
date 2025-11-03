@@ -1,0 +1,25 @@
+import 'package:flutter/material.dart';
+import 'package:islami_app_final/core/Theme/appliction_theme_manger.dart';
+import 'package:islami_app_final/module/splash/spalsh_view.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      theme: ApplictionThemeManger.lightTheme,
+      title: 'islamiApp',
+      debugShowCheckedModeBanner: false,
+      initialRoute: Splash_View.routeName,
+      routes: {
+        Splash_View.routeName: (context) => Splash_View(),
+      },
+    );
+  }
+}
