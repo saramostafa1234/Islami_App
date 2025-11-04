@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami_app_final/core/Theme/appliction_theme_manger.dart';
+import 'package:islami_app_final/layout/layout_view.dart';
+import 'package:islami_app_final/module/quran/widget/quran_details_view.dart';
 import 'package:islami_app_final/module/splash/spalsh_view.dart';
 
 void main() {
@@ -19,6 +21,8 @@ class MyApp extends StatelessWidget {
       initialRoute: Splash_View.routeName,
       routes: {
         Splash_View.routeName: (context) => Splash_View(),
+        LayoutView.routeName: (context) => LayoutView(),
+        QuranDetailsView.routeName: (context) => QuranDetailsView(),
       },
     );
   }

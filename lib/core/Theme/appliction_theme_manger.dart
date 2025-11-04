@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 
 class ApplictionThemeManger {
@@ -31,5 +29,33 @@ class ApplictionThemeManger {
             fontFamily: "El_Messiri",
             fontSize: 10,
             fontWeight: FontWeight.w400,
+          )),
+      dividerTheme: DividerThemeData(
+        color: PrimaryColor,
+      ),
+      textTheme: TextTheme(
+          titleLarge: TextStyle(
+            fontSize: 35,
+            fontWeight: FontWeight.bold,
+            fontFamily: "El_Messiri",
+            color: Color(0xFF242424),
+          ),
+          bodyLarge: TextStyle(
+            fontSize: 29,
+            fontWeight: FontWeight.w700,
+            fontFamily: "El_Messiri",
+            color: Color(0xFF242424),
+          ),
+          bodyMedium: TextStyle(
+            fontSize: 20,
+            fontWeight: FontWeight.w400,
+            fontFamily: "El_Messiri",
+            color: Color(0xFF242424),
+          ),
+          bodySmall: TextStyle(
+            fontSize: 24,
+            fontWeight: FontWeight.w500,
+            fontFamily: "El_Messiri",
+            color: Color(0xFF242424),
           )));
 }
