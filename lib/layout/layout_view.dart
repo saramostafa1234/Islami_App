@@ -5,6 +5,7 @@ import 'package:islami_app_final/module/hadeith/hadieth_view.dart';
 import 'package:islami_app_final/module/quran/quran_view.dart';
 import 'package:islami_app_final/module/sebha/sebha_view.dart';
 import 'package:islami_app_final/module/setting/setting_view.dart';
+import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 
 class LayoutView extends StatefulWidget {
   const LayoutView({super.key});
@@ -27,6 +28,8 @@ class _LayoutViewState extends State<LayoutView> {
 
   @override
   Widget build(BuildContext context) {
+    var theme = Theme.of(context);
+    var lang = AppLocalizations.of(context)!;
     return Container(
       decoration: BoxDecoration(
           image: DecorationImage(
@@ -34,7 +37,7 @@ class _LayoutViewState extends State<LayoutView> {
               fit: BoxFit.cover)),
       child: Scaffold(
         appBar: AppBar(
-          title: Text("اسلامي "),
+          title: Text(lang.islami),
         ),
         body: screenList[SelectedIndex],
         bottomNavigationBar: BottomNavigationBar(
@@ -47,20 +50,20 @@ class _LayoutViewState extends State<LayoutView> {
             items: [
               BottomNavigationBarItem(
                 icon: ImageIcon(AssetImage("assets/icons/quran (1).png")),
-                label: "Quran",
+                label: lang.quran,
               ),
               BottomNavigationBarItem(
                   icon: ImageIcon(AssetImage("assets/icons/hadeith.png")),
-                  label: "Hadeith"),
+                  label: lang.hadith),
               BottomNavigationBarItem(
                   icon: ImageIcon(AssetImage("assets/icons/sebha_blue.png")),
-                  label: "sebha"),
+                  label: lang.tasbeh),
               BottomNavigationBarItem(
                   icon: ImageIcon(AssetImage("assets/icons/radio.png")),
-                  label: "Radio"),
+                  label: lang.radio),
               BottomNavigationBarItem(
                   icon: ImageIcon(AssetImage("assets/icons/setting.png")),
-                  label: "Setting"),
+                  label: lang.setting),
             ]),
       ),
     );
